@@ -16,7 +16,7 @@ This portfolio demonstrates my experience with:
 ## Featured Documentation Samples
 
 ### Standard Operating Procedures
-- [[Screenshot Capture SOP]]
+- [[Run-on-History-SOP]]
 
 ### Process Documentation
 - [[GitHub Wiki Documentation Guide]]
