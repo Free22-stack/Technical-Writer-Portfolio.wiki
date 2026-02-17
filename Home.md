@@ -31,9 +31,10 @@ This portfolio demonstrates my experience with:
 - GitHub and GitHub Wiki
 - Markdown
 - Microsoft Word
-- Google Docs and Google Drive
+- Google Docs and Microsoft Word
 - Adobe InDesign
 - Version-controlled documentation workflows
+- Trello
 
 ---
 
