@@ -49,6 +49,8 @@ The documentation workflow consists of the following steps:
 
 2. Create a new Wiki page
 3. Enter and format documentation using Markdown
+<img width="582" height="394" alt="Markdown Language" src="https://github.com/user-attachments/assets/d2657e4f-69f2-431b-aad7-fcceb3932420" />
+
 4. Review and verify formatting
 5. Save and publish the page
 6. Link the page to the main portfolio or documentation hub
