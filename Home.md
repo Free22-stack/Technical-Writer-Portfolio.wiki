@@ -16,7 +16,8 @@ This portfolio demonstrates my experience with:
 ## Featured Documentation Samples
 
 ### Standard Operating Procedures
-- [[SOP – Run on History Content Creation and Publishing]]
+- [[SOP – Run on History Content Publishing Process]]
+
 
 ### Process Documentation
 - [[GitHub Wiki Documentation Guide]]
