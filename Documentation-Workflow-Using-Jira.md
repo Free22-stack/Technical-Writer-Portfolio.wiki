@@ -9,12 +9,12 @@ I use Jira to manage and track technical documentation tasks throughout the docu
 Documentation needs are identified and captured as tasks, but work has not started yet.
 
 **Examples**
-- Create Portable Generator User Guide
 - Update Equipment Startup SOP
 - Document troubleshooting procedures
 
 ### 2) TO DO
 Tasks are approved, prioritized, and ready to begin.
+<img width="979" height="379" alt="Jira Image 1" src="https://github.com/user-attachments/assets/3c1c1a1d-daf3-4460-95fe-09b7a11b96c1" />
 
 **Typical actions**
 - Confirm requirements and audience
@@ -46,7 +46,7 @@ Documentation is finalized and published.
 - Mark Jira issue complete
 
 ## Example Jira Issue Lifecycle
-**Task:** Write Portable Generator User Guide  
+**Task:**  Draft User Guide Documentation  
 **Issue Key:** KAN-3
 
 **Progression**
@@ -62,7 +62,9 @@ Documentation is finalized and published.
 - **Adobe InDesign**: professional layout and design (when needed)
 - **Microsoft Word / Google Docs**: drafting and editing
 
-## Screenshot (Optional)
-Add an image of your Jira board here:
 
-![Jira board showing documentation tasks](INSERT_IMAGE_LINK_HERE)
+
+
+
+
+
