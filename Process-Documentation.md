@@ -33,6 +33,9 @@ This process applies to:
 
 Before beginning, ensure you have:
 
+<img width="811" height="175" alt="Image 2" src="https://github.com/user-attachments/assets/bdfee282-9fb1-43ce-bb3d-1228b1bf4283" />
+
+
 - Access to the GitHub repository
 - Wiki permissions enabled
 - Documentation content prepared
