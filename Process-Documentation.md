@@ -45,6 +45,8 @@ Before beginning, ensure you have:
 The documentation workflow consists of the following steps:
 
 1. Access the GitHub repository Wiki
+<img width="1308" height="114" alt="Image 1" src="https://github.com/user-attachments/assets/dd449aa0-298c-4a8f-a766-404a9f1aa5cd" />
+
 2. Create a new Wiki page
 3. Enter and format documentation using Markdown
 4. Review and verify formatting
