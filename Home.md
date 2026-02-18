@@ -18,12 +18,14 @@ This portfolio demonstrates my experience with:
 ### Standard Operating Procedures
 - [[SOP – Run on History Content Publishing Process]]
 
-
-### Process Documentation
-- [[Process-Documentation]]
+### Portable Generator Operation and Safety Manual
+-  
 
 ### User Guides
 - [[User-Guide]]
+
+### Process Documentation
+- [[Process-Documentation]]
 
 ---
 
