@@ -21,6 +21,9 @@ This portfolio demonstrates my experience with:
 ### Portable Generator Operation and Safety Manual
 - [[Portable Generator Operation and Safety Manual]]
 
+# Documentation Workflow Using Jira
+ - 
+
 ### User Guides
 - [[User-Guide]]
 
