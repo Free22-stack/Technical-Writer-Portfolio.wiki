@@ -39,8 +39,7 @@ This portfolio demonstrates my experience with:
 - Microsoft Word
 - Google Docs and Microsoft Word
 - Adobe InDesign
-- Version-controlled documentation workflows
-- Trello
+- Jira and Trello
 
 ---
 
