@@ -7,7 +7,7 @@
 | Document Title | Creating and Publishing Documentation in GitHub Wiki |
 | Author | Rolando Segovia |
 | Version | 1.0 |
-| Date | February 2026 |
+| Date | 2026-02-17 |
 | Purpose | To define the process for creating, formatting, and publishing documentation using GitHub Wiki. |
 
 ---
