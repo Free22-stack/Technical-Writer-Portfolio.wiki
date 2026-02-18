@@ -1,0 +1,71 @@
+# Process Documentation: Creating and Publishing Documentation in GitHub Wiki
+
+## Document Information
+
+| Field | Value |
+|------|------|
+| Document Title | Creating and Publishing Documentation in GitHub Wiki |
+| Author | Rolando Segovia |
+| Version | 1.0 |
+| Date | February 2026 |
+| Purpose | To define the process for creating, formatting, and publishing documentation using GitHub Wiki. |
+
+---
+
+## Purpose
+
+This document outlines the standardized process for creating and publishing technical documentation using GitHub Wiki. This ensures documentation is clear, consistent, and accessible to users and stakeholders.
+
+---
+
+## Scope
+
+This process applies to:
+
+- Technical writers
+- Documentation contributors
+- Repository owners
+- Team members responsible for maintaining documentation
+
+---
+
+## Prerequisites
+
+Before beginning, ensure you have:
+
+- Access to the GitHub repository
+- Wiki permissions enabled
+- Documentation content prepared
+- Basic knowledge of Markdown formatting
+
+---
+
+## Process Overview
+
+The documentation workflow consists of the following steps:
+
+1. Access the GitHub repository Wiki
+2. Create a new Wiki page
+3. Enter and format documentation using Markdown
+4. Review and verify formatting
+5. Save and publish the page
+6. Link the page to the main portfolio or documentation hub
+
+---
+
+## Detailed Procedure
+
+### Step 1: Access the Wiki
+
+1. Navigate to the GitHub repository.
+2. Click the **Wiki** tab at the top of the repository.
+
+---
+
+### Step 2: Create a New Page
+
+1. Click **New Page**.
+2. Enter a descriptive title for the documentation.
+3. Ensure the title clearly reflects the document purpose.
+
+Example:
