@@ -17,6 +17,9 @@ Portable generators provide temporary electrical power during outages, maintenan
 
 ## 2. Safety Information
 
+<img width="550" height="700" alt="Portable Generator Graphic2" src="https://github.com/user-attachments/assets/8b45d035-c6f8-4a26-96f3-ee234dd16d1b" />
+
+
 WARNING: Improper generator operation may result in injury, fire, or equipment damage.
 
 Follow all safety guidelines:
@@ -30,6 +33,9 @@ Follow all safety guidelines:
 ---
 
 ## 3. Generator Components
+
+<img width="550" height="700" alt="Portable Generator Graphic3" src="https://github.com/user-attachments/assets/5f57dbcb-49af-4082-9232-47fd7d22c7c2" />
+
 
 The generator includes the following main components:
 
