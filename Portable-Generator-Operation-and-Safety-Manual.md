@@ -46,9 +46,7 @@ The generator includes the following main components:
 • Engine Housing  
 • Starter Cord  
 
-Refer to Figure 1 for component identification.
-
-[Figure 1: Portable Generator Components Diagram]
+[Figure above: Portable Generator Components Diagram]
 
 ---
 
