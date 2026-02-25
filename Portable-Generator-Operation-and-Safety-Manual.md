@@ -7,8 +7,7 @@ Prepared by: Technical Documentation
 ---
 
 ## 1. Overview
-
-![Portable Generator Graphic](https://github.com/user-attachments/assets/36cde08d-171e-4a88-a02c-9aedc7a09f43)
+<img width="550" height="700" alt="Portable Generator Graphic" src="https://github.com/user-attachments/assets/f6d869fd-9cd4-4bfc-9a7c-06d955bead5b" />
 
 This manual provides instructions for the safe operation and basic maintenance of a portable generator. It includes startup procedures, shutdown procedures, safety precautions, and troubleshooting guidance.
 
