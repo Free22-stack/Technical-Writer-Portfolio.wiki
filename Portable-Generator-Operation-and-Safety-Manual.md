@@ -8,6 +8,8 @@ Prepared by: Technical Documentation
 
 ## 1. Overview
 
+![Portable Generator Graphic](https://github.com/user-attachments/assets/36cde08d-171e-4a88-a02c-9aedc7a09f43)
+
 This manual provides instructions for the safe operation and basic maintenance of a portable generator. It includes startup procedures, shutdown procedures, safety precautions, and troubleshooting guidance.
 
 Portable generators provide temporary electrical power during outages, maintenance operations, and remote work environments.
